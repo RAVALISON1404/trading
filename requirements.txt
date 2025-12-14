@@ -1,0 +1,9 @@
+ta
+scikit-learn
+imbalanced-learn
+numpy
+pandas
+metatrader5
+torch
+torchvision
+pytorch-lightning
